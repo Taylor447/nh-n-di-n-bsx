@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['license_plate']
+
+roboflow:
+  workspace: hong-tuns-workspace
+  project: license-plate-detection-5jipo
+  version: 3
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/hong-tuns-workspace/license-plate-detection-5jipo/dataset/3
