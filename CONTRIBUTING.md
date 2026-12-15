@@ -8,6 +8,7 @@ Thank you for your interest in contributing to this project.
 * Đỗ Trung Kiên
 * Hoàng Hoàng Tuấn
 * Hà Duy Long
+* Nguyễn Đức Tài
 
 ## How to Contribute
 
